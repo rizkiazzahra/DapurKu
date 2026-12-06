@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- LIGHT MODE -->
+    <color name="light_background">#FFF9F5</color>
+    <color name="light_surface">#FFFFFFFF</color>
+    <color name="light_text">#352522</color>
+    <color name="light_secondary_text">#96847D</color>
+    <color name="light_card">#FFFFFFFF</color>
+
+    <!-- DARK MODE -->
+    <color name="dark_background">#191516</color>
+    <color name="dark_surface">#252022</color>
+    <color name="dark_text">#FFF4F0</color>
+    <color name="dark_secondary_text">#C0AAA5</color>
+    <color name="dark_card">#30282B</color>
+
+    <!-- WARNA UTAMA -->
+    <color name="maroon">#800020</color>
+    <color name="maroon_light">#A83250</color>
+</resources>

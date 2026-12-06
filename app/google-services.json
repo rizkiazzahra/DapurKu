@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376925676272",
+    "project_id": "dapurku-b301d",
+    "storage_bucket": "dapurku-b301d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376925676272:android:1819564ad27fc61fff5835",
+        "android_client_info": {
+          "package_name": "com.example.dapurku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDukH4Uu8Oz8WWYnF6tVaXuhmXHy3tiG2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

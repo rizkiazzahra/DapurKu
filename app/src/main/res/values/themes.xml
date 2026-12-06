@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- LIGHT MODE -->
+    <style name="Theme.DapurKu.Light"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">#800020</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="android:colorBackground">#FFF9F5</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#352522</item>
+        <item name="colorOnSurfaceVariant">#96847D</item>
+        <item name="colorOutline">#F0E7E2</item>
+
+        <item name="android:windowBackground">#FFF9F5</item>
+        <item name="android:statusBarColor">#FFF9F5</item>
+        <item name="android:navigationBarColor">#FFF9F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+
+    <!-- DARK MODE -->
+    <style name="Theme.DapurKu.Dark"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <item name="colorPrimary">#A83250</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="android:colorBackground">#171315</item>
+
+        <item name="colorSurface">#30252A</item>
+        <item name="colorOnSurface">#F8EDEF</item>
+        <item name="colorOnSurfaceVariant">#BDA9AE</item>
+        <item name="colorOutline">#514448</item>
+
+        <item name="android:windowBackground">#171315</item>
+        <item name="android:statusBarColor">#171315</item>
+        <item name="android:navigationBarColor">#171315</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+
+    <!-- TEMA DEFAULT -->
+    <style name="Base.Theme.DapurKu"
+        parent="Theme.DapurKu.Light" />
+
+    <style name="Theme.DapurKu"
+        parent="Base.Theme.DapurKu" />
+
+</resources>

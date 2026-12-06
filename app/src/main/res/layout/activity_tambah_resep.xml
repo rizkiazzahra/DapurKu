@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tambah Resep"
+            android:textColor="?attr/colorPrimary"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Catat resep masakan favoritmu."
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="14sp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Foto Resep"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/ivFotoResep"
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="10dp"
+            android:background="?attr/colorSurfaceVariant"
+            android:contentDescription="Foto resep"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_gallery" />
+
+        <Button
+            android:id="@+id/btnPilihFoto"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Pilih Foto dari Galeri"
+            android:textColor="?attr/colorPrimary"
+            android:textStyle="bold"
+            android:background="@drawable/bg_batal"
+            android:backgroundTint="@null"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nama Resep"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etNamaResep"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Contoh: Nasi Goreng"
+            android:singleLine="true"
+            android:padding="12dp"
+            android:background="@drawable/bg_card"
+            android:textColor="?attr/colorOnSurface"
+            android:textColorHint="?attr/colorOnSurfaceVariant"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kategori"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spKategori"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_card"
+            android:padding="8dp"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bahan-bahan"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etBahan"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Masukkan bahan-bahan resep"
+            android:gravity="top"
+            android:padding="12dp"
+            android:background="@drawable/bg_card"
+            android:textColor="?attr/colorOnSurface"
+            android:textColorHint="?attr/colorOnSurfaceVariant"
+            android:inputType="textMultiLine"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Langkah Memasak"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etLangkah"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:hint="Tuliskan langkah-langkah memasak"
+            android:gravity="top"
+            android:padding="12dp"
+            android:background="@drawable/bg_card"
+            android:textColor="?attr/colorOnSurface"
+            android:textColorHint="?attr/colorOnSurfaceVariant"
+            android:inputType="textMultiLine"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Waktu Memasak"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etWaktu"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Contoh: 30 menit"
+            android:singleLine="true"
+            android:padding="12dp"
+            android:background="@drawable/bg_card"
+            android:textColor="?attr/colorOnSurface"
+            android:textColorHint="?attr/colorOnSurfaceVariant"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnSimpanResep"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Simpan Resep"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:background="@drawable/bg_banner"
+            android:backgroundTint="@null" />
+
+        <Button
+            android:id="@+id/btnBatal"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Batal"
+            android:textColor="?attr/colorPrimary"
+            android:textStyle="bold"
+            android:background="@drawable/bg_batal"
+            android:backgroundTint="@null"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>
